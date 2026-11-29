@@ -12,7 +12,7 @@ A aba **Configurações** reúne o geral. Cada aba (Campanha, Regex, Mapas, Ferr
 | **Overlays** | Tamanho e liga/desliga de cada overlay |
 | **Preço** | Teclas e opções da checagem de preço |
 | **Transmissão (OBS)** | [Link para a live](Transmissão-OBS) |
-| **Comportamento** | ESC, bandeja e atualizações |
+| **Comportamento** | ESC, bandeja, atualizações e a opção de desenhar o app sem a placa de vídeo (ajuda se o jogo travar com o app aberto) |
 | **Versão** | Versão instalada e botão de atualizar |
 | **Sobre e créditos** | Créditos e fontes de dados |
 

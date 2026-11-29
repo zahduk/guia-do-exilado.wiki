@@ -2,7 +2,7 @@
 
 Ajuda a responder três perguntas sobre waystones: **posso fazer?**, **vale a pena?** e **como achar vários no stash?**
 
-Os perfis de **Build** e de **Farm** ficam no topo da página e mudam a avaliação.
+As abas são **Meus critérios**, **RegEx**, **Perfis & builds**, **Histórico** e **Ajustes**. Os perfis de **Build** e de **Farm** ativos aparecem no topo de Meus critérios e de RegEx e mudam a avaliação.
 
 ## Meus critérios
 
@@ -13,7 +13,7 @@ Os perfis de **Build** e de **Farm** ficam no topo da página e mudam a avaliaç
 - **+ Adicionar** escolhe um modificador; o **Catálogo completo** lista todos, com filtros e busca.
 - O que você não configurar fica neutro.
 
-## Busca rápida
+## RegEx
 
 ![Busca rápida](images/mapas-busca.jpg)
 
@@ -30,11 +30,13 @@ O quadro **O que sua busca vai encontrar** explica o resultado. **Detalhes da Re
 
 Lista de mapas e chefes. O Guia registra sozinho o tempo e as mortes de cada passada, lido do `Client.txt` (nada é lido da tela).
 
+## Perfis & builds
+
+Estratégias de farm prontas (Currency, Gold, Experience, Essence, Strongbox) e os perfis de build e de farm: escolha o ativo, crie um novo (**+ Novo**), exporte, importe ou apague.
+
 ## Ajustes
 
-![Ajustes dos mapas](images/mapas-ajustes.jpg)
-
-Estratégias de farm prontas (Currency, Gold, Experience, Essence, Strongbox), perfis de build e de farm (com exportar/importar) e as opções do overlay do waystone.
+As opções do overlay do waystone (mostrar ao copiar, modo compacto, esconder modificadores neutros) e os atalhos do item.
 
 ## Painel do waystone no jogo
 
