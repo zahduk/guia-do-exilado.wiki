@@ -4,27 +4,29 @@ Gera buscas para o campo de pesquisa do jogo (vendedor, stash). Tudo é copiado 
 
 ## Criar Regex
 
-![Criar Regex](images/regex-criar.jpg)
+![Criar Regex](images/regex-criar.png)
 
-Três painéis com ícones: **Tipo de equipamento**, **Propriedades** e **Modificadores**, e um resumo fixo à direita com a regex gerada.
+Três colunas, cada uma com a **própria barra de rolagem**: **Equipamentos**, **Modificadores** (com campo de busca) e **Resumo da busca**, com a regex gerada.
 
 - Cobre armaduras, mão secundária, armas de uma e duas mãos e acessórios.
 - O equipamento escolhido destaca os modificadores mais úteis (botas destacam velocidade de movimento).
 - Dá para filtrar por defesa da base, raridade, nível do item, nível exigido e modificadores (resistências, vida, dano adicional, +nível de habilidades, atributos).
-- O resumo explica a busca em português e mostra quantos caracteres ela usa.
-- **Copiar Regex** copia; **Salvar** guarda em Meus RegEx.
+- **Copiar Regex** copia na hora (o botão mostra "Copiado").
+- **Salvar Regex** guarda em Meus RegEx com o nome digitado (ou um nome sugerido, também com Enter); a **estrela** salva já como favorito do menu F6. Salvar não limpa a seleção.
 
 ## Biblioteca
 
-![Biblioteca](images/regex-biblioteca.jpg)
+![Biblioteca](images/regex-biblioteca.png)
 
-Buscas prontas: botas com movimento, resistências, vida, mana, spirit, +nível de habilidades e uma para cada classe de arma. Use a estrela para favoritar e **Copiar** para levar ao jogo.
+Lista de buscas prontas (**Favoritos**, **Todos**, **Essenciais** e **Armas**) e, à direita, os detalhes da selecionada: equipamento, modificadores e a regex com o contador de 250 caracteres. **Copiar** leva para o jogo e **Personalizar** abre o construtor já preenchido. A estrela favorita a busca para o menu F6.
+
+Há buscas para botas, resistências, vida, dano adicional, velocidade de ataque e conjuração, +nível de habilidades e uma para cada tipo de arma (Dagger, Sword, Axe, Trap, Bow e outras).
 
 ## Meus RegEx
 
-![Meus RegEx](images/regex-meus.jpg)
+![Meus RegEx](images/regex-meus.png)
 
-Suas buscas salvas, com favoritos, variações, categorias e exportar/importar coleções. A **ordem das favoritas** (setas ▲▼) define os números do menu rápido.
+Suas buscas salvas: **Acesso rápido** (as favoritas, na ordem do menu F6; arraste ou use ▲▼ para reordenar) e **Demais buscas**. Há busca, filtro por categoria, exportar e importar coleções e **Nova string**.
 
 ## Menu rápido (F6)
 

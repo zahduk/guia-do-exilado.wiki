@@ -12,7 +12,7 @@ Comandos de chat com uma tecla. **F5** envia `/hideout` direto; **F3** abre um m
 
 ![Alarmes](images/ferramentas-alarmes.jpg)
 
-Relógio com seletor de tempo, alarmes ativos, cronômetro e **Meus alarmes** (salvos, com ícone). O aviso toca som e aparece num **overlay por cima do jogo** que dá para arrastar, pausar, dispensar, repetir ou fechar.
+Relógio com seletor de tempo, alarmes ativos, cronômetro e **Meus alarmes** (salvos, com ícone). O aviso toca som e aparece num **overlay por cima do jogo** que dá para arrastar (pelo quadradinho), pausar, dispensar, repetir ou fechar (no X). Se fechar, reabra em **Mostrar no jogo**.
 
 ## Notas
 
