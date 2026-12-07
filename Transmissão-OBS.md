@@ -1,25 +1,19 @@
 # Transmissão (OBS)
 
-Mostra na live os overlays do Guia e o app aberto, **sem transmitir a tela inteira**. Tudo é desenhado ao vivo pelo próprio OBS, a partir dos mesmos dados do app: não há capturas de tela nem imagens, então pesa pouco para o jogo.
+Mostra o Guia na sua live **sem capturar a tela inteira**: o próprio OBS desenha o app, o HUD, o timer, as notas, o price check e os menus, a partir dos mesmos dados do app. Não há captura de tela, então pesa pouco para o jogo.
+
+![Transmissão (OBS)](images/configuracoes-obs.jpg)
 
 ## Como configurar
 
-1. Em **Configurações → Transmissão (OBS)**, ligue a integração.
-2. No OBS, adicione uma fonte **Navegador** para cada overlay que quiser, colando o link correspondente:
+1. Em **Configurações → Transmissão (OBS)**, ligue **Ativar integração com o OBS**.
+2. Clique em **Copiar link**.
+3. No OBS, adicione uma fonte **Navegador** e cole o link.
+4. Use a resolução da sua tela como largura e altura.
+5. Para ficar bem liso, deixe a fonte e o vídeo do OBS em **60 FPS**.
 
-| Link | Mostra | Tamanho sugerido |
-| --- | --- | --- |
-| **HUD** | Act Tracker | 440 × 300 |
-| **Timer (alarmes)** | Alarmes ativos | ajuste conforme o cartão |
-| **Notas fixas** | Notas fixadas no jogo | ajuste conforme o cartão |
-| **App aberto** | O app, quando aberto por cima do jogo (segurando ESC) | 1320 × 822 |
-| **Tela inteira** | Todos os overlays e o app numa fonte só | resolução da sua tela (pesa mais) |
+O fundo é transparente. O HUD, o timer e as notas aparecem sempre que estão ligados, mesmo com o jogo fechado. O app e os menus aparecem quando estão na sua tela.
 
-3. Posicione e redimensione cada fonte na sua cena.
-4. Para ficar bem liso, ajuste o **FPS** da fonte para 60 e marque **Desligar fonte quando não estiver visível**.
+## Mantenha o link privado
 
-O fundo é transparente. Cada overlay só aparece enquanto estiver visível no jogo. O app só vai para a live quando é aberto por cima do jogo (ESC): abrir o app pela bandeja não aparece na transmissão.
-
-## Segurança
-
-O servidor é local (127.0.0.1) e protegido por uma chave: só mostra o que é do próprio Guia (nunca o jogo). **Não mostre os links na live.** Em **Gerar nova chave** você invalida os links antigos.
+O link só funciona neste computador e é protegido por uma chave. **Não mostre o link durante a live** (com o Guia aberto na tela, ele também aparece). Se o link vazar, **Gerar nova chave** desliga o antigo.

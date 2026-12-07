@@ -1,41 +1,37 @@
 # Regex
 
-Gera buscas para o campo de pesquisa do jogo (vendedor, stash). Tudo é copiado para a área de transferência; no jogo, **Ctrl+F → Ctrl+V**. O limite do jogo é de **250 caracteres**.
+Monta buscas para o campo de pesquisa do jogo (vendedor e baú). Tudo é copiado para a área de transferência; no jogo, **Ctrl+F → Ctrl+V**. O contador mostra o limite do jogo, de **250 caracteres**.
 
-## Criar Regex
+O menu da esquerda tem as categorias: **Vendedor**, **Mapas**, **Tablets**, **Relics** e **Bases de itens**. A categoria Mapas tem página própria: [Mapas](Mapas).
 
-![Criar Regex](images/regex-criar.png)
+## Vendedor
 
-Três colunas, cada uma com a **própria barra de rolagem**: **Equipamentos**, **Modificadores** (com campo de busca) e **Resumo da busca**, com a regex gerada.
+### Salvos
 
-- Cobre armaduras, mão secundária, armas de uma e duas mãos e acessórios.
-- O equipamento escolhido destaca os modificadores mais úteis (botas destacam velocidade de movimento).
-- Dá para filtrar por defesa da base, raridade, nível do item, nível exigido e modificadores (resistências, vida, dano adicional, +nível de habilidades, atributos).
-- **Copiar Regex** copia na hora (o botão mostra "Copiado").
-- **Salvar Regex** guarda em Meus RegEx com o nome digitado (ou um nome sugerido, também com Enter); a **estrela** salva já como favorito do menu F6. Salvar não limpa a seleção.
+![Salvos](images/regex-salvos.jpg)
 
-## Biblioteca
+As suas buscas. Em cima, o **Acesso rápido · F6** (as favoritas, na ordem do menu rápido); embaixo, as demais. À direita, a busca escolhida com **Copiar**, **Editar string**, **Colocar no F6** e **Excluir**. **Nova string** cria uma busca do zero; **Exportar** e **Importar** levam as buscas para outro computador.
 
-![Biblioteca](images/regex-biblioteca.png)
+### Criar
 
-Lista de buscas prontas (**Favoritos**, **Todos**, **Essenciais** e **Armas**) e, à direita, os detalhes da selecionada: equipamento, modificadores e a regex com o contador de 250 caracteres. **Copiar** leva para o jogo e **Personalizar** abre o construtor já preenchido. A estrela favorita a busca para o menu F6.
+![Criar](images/regex-criar.jpg)
 
-Há buscas para botas, resistências, vida, dano adicional, velocidade de ataque e conjuração, +nível de habilidades e uma para cada tipo de arma (Dagger, Sword, Axe, Trap, Bow e outras).
+Escolha o **equipamento** (armaduras, armas, mão secundária, acessórios) e os **modificadores** (dano, vida, mana, Spirit, resistências, atributos e outros). A barra de baixo mostra o resumo, o tamanho da busca e os botões **Copiar**, **Salvar** e **Salvar e favoritar**. Cada grupo tem "Marcar todas" e "Limpar".
 
-## Meus RegEx
+### Biblioteca
 
-![Meus RegEx](images/regex-meus.png)
+![Biblioteca](images/regex-biblioteca.jpg)
 
-Suas buscas salvas: **Acesso rápido** (as favoritas, na ordem do menu F6; arraste ou use ▲▼ para reordenar) e **Demais buscas**. Há busca, filtro por categoria, exportar e importar coleções e **Nova string**.
+Buscas prontas: essenciais (botas com velocidade de movimento, resistências, vida, +nível de habilidades) e uma para cada tipo de arma. A estrela favorita para o F6.
+
+## Tablets, Relics e Bases de itens
+
+![Tablets](images/regex-tablets.jpg)
+
+Mesma ideia: escolha o tipo, a raridade e os modificadores, e copie ou salve. Cada categoria tem **Salvos** e **Criar**.
 
 ## Menu rápido (F6)
 
-![Menu rápido](images/regex-menu-rapido.jpg)
+Perto de um vendedor (ou com o baú aberto), aperte **F6**: aparece um menu junto ao mouse com as suas favoritas. Escolha com o mouse, as setas + Enter ou os números **1–9**. A busca é colada no campo de pesquisa do jogo (dá para desligar a colagem automática). As opções do menu ficam em **Configurações → Regex e mapas**.
 
-Perto de um vendedor, aperte **F6**: aparece um menu com as favoritas. Escolha com o mouse, setas + Enter ou os números **1–9**. A busca é copiada e colada no campo de busca do vendedor (dá para desligar a colagem automática). Uma busca com mais de uma variação abre um submenu.
-
-## Ajustes
-
-![Ajustes do Regex](images/regex-ajustes.jpg)
-
-A tecla do menu, mostrar só favoritas, fechar depois de escolher, lembrar a última opção e colar no campo de busca.
+> As buscas dependem do idioma do seu cliente. Confira o **idioma do jogo** em Configurações.

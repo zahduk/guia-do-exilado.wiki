@@ -1,50 +1,45 @@
 # Campanha
 
-A aba **Campanha** acompanha a sua run pelos Atos 1–4 e Interlúdios 1–3. Tem três visões e os **Ajustes** à direita.
+A aba **Campanha** acompanha a sua run pelos **Atos 1 a 4**. O guia avança sozinho lendo o log do jogo: você não precisa marcar nada. São três visões: **Progressão**, **Recompensas** e **Desempenho**. O nível do personagem aparece no canto, com a diferença para o nível da área (em vermelho quando você está abaixo).
 
 ## Progressão
 
 ![Progressão](images/campanha-progressao.jpg)
 
-- **Esquerda:** a rota do ato, etapa por etapa. Use as setas ao lado do nome do ato para trocar de ato.
-- **Direita:** o objetivo atual, a recompensa da missão e o **próximo destino**.
+- **Esquerda:** a rota do ato, área por área. As setas ao lado do nome trocam de ato; o **i** mostra a legenda dos ícones (chefe, recompensa, cidade, waypoint, NPC).
+- **Direita:** o **objetivo atual**, com a paisagem da área ao fundo, o **bônus permanente** que dá para pegar ali e o **próximo destino**.
 - **Embaixo:** uma faixa de progresso por ato e o cronômetro.
-- Botões **Voltar**, **Reiniciar** e **Próxima etapa** para ajustar à mão.
+- **Voltar** e **Próxima etapa** ajustam o guia à mão; os botões do meio reiniciam a run e iniciam ou pausam o cronômetro.
 
 Como o guia avança:
 
-- Sozinho, quando você entra na área de destino da etapa.
-- Se você pular etapas, ele se sincroniza ao entrar numa área mais à frente.
+- Sozinho, quando você entra na área de destino.
+- Se você pular etapas, ele se acerta ao entrar numa área mais à frente.
 - Morrer ou voltar ao checkpoint não avança a missão.
-- Conteúdo **opcional** (chefes extras, baús) aparece embaixo do passo principal, sem desviar a rota. Dá para ligar e desligar nos Ajustes.
+- Conteúdo **opcional** (chefes extras, baús) aparece junto do passo, sem desviar a rota.
 
-O **nível** do personagem aparece no topo, junto de um indicador de nível da área (acima ou abaixo do recomendado).
+## Layouts da área
+
+![Layouts da área](images/campanha-layouts.jpg)
+
+No objetivo atual, **Ver layouts da área** mostra os desenhos possíveis do mapa da área. Clique no desenho igual ao seu minimapa: o Guia lembra a escolha. Dá para girar e espelhar cada desenho. No jogo, a mesma coisa abre por cima da tela com **Alt+L** (veja [Overlays no jogo](Overlays-no-jogo)).
 
 ## Recompensas
 
 ![Recompensas](images/campanha-recompensas.jpg)
 
-Os **32 bônus permanentes** da campanha: 24 pontos passivos, 100 Spirit, resistências, vida e mana, escolhas e utilidades. Cada um mostra onde e como pegar, e um botão leva direto à etapa do guia.
+Todos os bônus permanentes da campanha (pontos passivos, Spirit, resistências, vida e outros), na ordem dos atos, com a imagem do item da missão. No topo, quanto você já pegou. Dá para pesquisar, filtrar por ato e ver só **Deveria ter pego** (ficou para trás) ou **Ainda vou pegar**. Não precisa marcar nada: a lista segue a etapa atual. O alfinete leva direto à etapa do guia.
 
 ## Desempenho
 
 ![Desempenho](images/campanha-desempenho.jpg)
 
-- Tempo total, tempo do ato atual e progresso geral.
-- Tabela por ato com tempo atual, **recorde** e diferença.
-- **Exportar CSV** salva em `Documentos\Guia do Exilado\campanhas-poe2.csv`.
+Tempo total, tempo do ato atual e progresso. A tabela mostra cada ato com o tempo atual, o **recorde** e a diferença. **Exportar CSV** salva os tempos numa planilha.
 
 ## Cronômetro
 
-Conta o tempo total e o de cada ato. Pausa sozinho quando:
+Conta o tempo total e o de cada ato. Pausa sozinho quando o jogo perde o foco, quando você fica parado (AFK) e na tela de login; no esconderijo é opcional. As regras ficam em **Configurações → Campanha**.
 
-- o jogo perde o foco;
-- você fica parado (AFK) por mais de 10 segundos (configurável);
-- você está no hideout (opcional);
-- está na tela de login.
+## HUD
 
-## Ajustes
-
-![Ajustes da Campanha](images/campanha-ajustes.jpg)
-
-Modo início de liga, mostrar opcionais, avançar sozinho, regras do cronômetro, HUD e atalhos de navegação.
+O passo atual também aparece por cima do jogo, no **HUD**. Veja [Overlays no jogo](Overlays-no-jogo).
