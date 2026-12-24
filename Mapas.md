@@ -1,43 +1,40 @@
-# Mapas
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki">Início</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Maps">English</a></sub>
 
-Fica em **Regex → Mapas**. Ajuda a responder três perguntas sobre waystones: **posso fazer?**, **vale a pena?** e **como achar as boas no baú (ou no trade)?**
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/mapas.jpg" width="860" alt="Modificadores de mapa marcados como Quero e Não quero"></p>
 
-As abas são **Perfil**, **RegEx**, **Trade** e **Histórico**.
+Marque o que sua build não aguenta e o que você quer farmar. Isso vale para a busca no baú, para o trade e para o card da waystone.
 
-## Perfil
+- **1º clique:** quero.
+- **2º clique:** não quero.
+- **3º clique:** desmarca.
 
-![Perfil](images/mapas-perfil.jpg)
+Fica em **Regex → Mapas**. Se você joga com mais de uma build, crie um perfil para cada uma.
 
-Duas listas lado a lado:
+## Avaliar uma waystone
 
-- **Evitar modificadores** (perfil de risco): de 1 a 3 caveiras por modificador. Quanto mais caveiras, pior para a sua build.
-- **Procurar modificadores** (perfil de farm): de 1 a 3 estrelas, com valor mínimo opcional (quantidade, raridade, tamanho dos grupos...).
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/waystone.jpg" alt="Card da waystone com risco baixo"></p>
 
-Cada lado tem o seu perfil, com criar, importar, exportar, renomear e apagar. Assim você guarda um perfil por build e um por estratégia de farm. Embaixo, o **Catálogo completo de modificadores** lista todos, com busca e filtros. O que você não marcar fica neutro.
+Mouse em cima dela e <kbd>CapsLock</kbd>. O card diz o risco e mostra os modificadores ruins e os que você quer.
 
-## RegEx
+| Quantos "não quero" | Risco |
+|---|---|
+| Nenhum | Bom |
+| 1 | Baixo |
+| 2 | Médio |
+| 3 ou mais | Alto |
 
-![RegEx](images/mapas-regex.jpg)
+## Histórico de mapas
 
-Monta a busca para o baú com dois critérios:
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/historico.jpg" width="860" alt="Histórico de mapas com tempo, chefe e mortes"></p>
 
-- **Evitar mapas:** esconde waystones com modificadores a partir de 1, 2 ou 3 caveiras.
-- **Procurar mapas:** mostra waystones com modificadores procurados a partir de 1, 2 ou 3 estrelas, com "pelo menos um" ou "todos".
+Seus mapas, com o chefe, o tempo médio, o melhor tempo e onde você morreu.
 
-O **Resumo da busca** explica o resultado. Depois é só **Copiar busca** e colar no baú com Ctrl+F → Ctrl+V.
+## Sessões
 
-## Trade
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/sessoes.jpg" width="860" alt="Sessões com mapas por hora"></p>
 
-![Trade](images/mapas-trade.jpg)
+Quantos mapas você fez por hora e quanto tempo passou em cada lugar. Tempo parado não conta.
 
-Os mesmos critérios viram uma busca no site de trade: escolha a liga, o tier, a raridade, o preço e se aceita corrompido, delírio ou santificado, e clique em **Buscar no Trade**.
+---
 
-## Histórico
-
-![Histórico](images/mapas-historico.jpg)
-
-A lista de mapas e chefes do Atlas, com busca. Escolha um mapa para ver o layout, o chefe e **as suas passadas**: quantas, tempo médio, melhor tempo e quantas tiveram morte. O Guia anota sozinho, pelo log do jogo, quando você entra num mapa (o tempo soma as idas e voltas pelo portal). Ligue **Seguir o mapa em que estou** para a lista acompanhar você.
-
-## Painel do waystone no jogo
-
-Passe o mouse num waystone e aperte a omnikey (CapsLock): aparece um painel com os números do mapa e um veredito (**Bom**, **Risco baixo**, **médio** ou **alto**), com os pontos de atenção e os modificadores procurados primeiro. As opções ficam em **Configurações → Geral e interface** (bloco do waystone).
+[← Regex](https://github.com/zahduk/guia-do-exilado/wiki/Regex) &nbsp;·&nbsp; [Filtro de itens →](https://github.com/zahduk/guia-do-exilado/wiki/Filtro-de-itens)

@@ -1,43 +1,106 @@
-# FAQ
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki/English">Home</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/D%C3%BAvidas">Português</a></sub>
 
-**Windows says "Windows protected your PC".**
-That's SmartScreen, common for new programs without a signing certificate. Click **More info → Run anyway**.
+## Something isn't working
 
-**Will it lag the game?**
-No. The app barely uses the CPU. If the game stutters with the app open, turn on **Turn off hardware acceleration** in Settings → General & interface.
+<details>
+<summary><b>A key does nothing</b></summary>
 
-**The overlays don't show over the game.**
-Play PoE2 in **windowed** or **borderless fullscreen**. In exclusive fullscreen Windows doesn't allow windows on top.
+Click the game window and try again. If the game runs as administrator, run the Guide as administrator too. If it still doesn't work, another program may be using that key: change it in **Start here → Hotkeys**.
 
-**The hotkeys do nothing.**
-- Hotkeys only work with PoE2 in front.
-- If the game runs **as administrator**, the app warns you (the red "!" at the top). Close both and open the game normally, or open the Guide as administrator too (right-click → Run as administrator).
-- If another program uses the same key, **Settings → Hotkeys** shows it; pick another key.
-- If it still fails, ask on [Discord](https://discord.gg/aby2dDHtgt) (#bugs channel) and send the `debug.log` file (in `%APPDATA%\guia-do-exilado\`).
+</details>
 
-**The bottom bar doesn't say "Following your game".**
-Check the log file (`Client.txt`) in **Settings → Integrations**.
+<details>
+<summary><b>Nothing shows over the game</b></summary>
 
-**The campaign guide doesn't move forward.**
-It moves when you enter the step's destination area. If you skipped steps, enter an area further ahead and it catches up. You can also use **Next step**.
+Set the game to **windowed** or **borderless fullscreen**.
 
-**Regex searches find nothing.**
-Check that the **game language** in Settings matches your PoE2 client.
+</details>
 
-**CapsLock stopped working.**
-The omnikey only acts with PoE2 in front. To change or turn it off, go to **Settings → Hotkeys**.
+<details>
+<summary><b>The price doesn't show</b></summary>
 
-**The Upgrader says it can't find Path of Building 2.**
-Pick the PoB2 folder in **Settings → Integrations**.
+The mouse has to be over the item. If the window asks you to sign in, do it in **Settings → Price check**. Some items have no listings at all.
 
-**How do I quit the app for good?**
-The X only hides the window. Use **Quit** on the tray icon.
+</details>
 
-**Can I get banned?**
-Same as any overlay: one action per key, no screen reading and no touching the game's memory. See [Security and privacy](Security-and-privacy).
+<details>
+<summary><b>The campaign doesn't move on</b></summary>
 
-**Will there be a PoE 1 version?**
-Yes, but for now the focus is PoE 2.
+It moves when you enter the next area. If the bottom bar doesn't say **Following your game**, pick the `Client.txt` file in **Settings → Integrations**.
 
-**I found a bug or have an idea.**
-Tell us on [Discord](https://discord.gg/aby2dDHtgt): **#bugs** for problems and **#sugestoes** for ideas.
+</details>
+
+<details>
+<summary><b>The regex finds nothing</b></summary>
+
+Set the **game language** in Settings to the one your Path of Exile 2 uses.
+
+</details>
+
+<details>
+<summary><b>The Upgrader can't find Path of Building 2</b></summary>
+
+Pick its folder in **Settings → Integrations**.
+
+</details>
+
+<details>
+<summary><b>The game freezes or flickers with the app open</b></summary>
+
+Turn on **Turn off hardware acceleration** in **Settings → General & interface** and restart the app.
+
+</details>
+
+<details>
+<summary><b>Windows says it doesn't recognize the app</b></summary>
+
+Click **More info**, then **Run anyway**. The app isn't signed yet.
+
+</details>
+
+## Common questions
+
+<details>
+<summary><b>Will I get banned?</b></summary>
+
+The app follows GGG's rules: one action per key, and it never touches the game's memory. Even so, no tool is officially approved. See [Safety](https://github.com/zahduk/guia-do-exilado/wiki/Safety).
+
+</details>
+
+<details>
+<summary><b>Will it slow my game down?</b></summary>
+
+It shouldn't. It barely uses your processor.
+
+</details>
+
+<details>
+<summary><b>Is it paid?</b></summary>
+
+No. It's free, with no ads.
+
+</details>
+
+<details>
+<summary><b>Does it work with Path of Exile 1?</b></summary>
+
+Not yet. For now the focus is Path of Exile 2.
+
+</details>
+
+<details>
+<summary><b>How do I close it for good?</b></summary>
+
+Click **Quit** on the icon next to the Windows clock. The X only hides the window.
+
+</details>
+
+## Talk to us
+
+Tell us about the problem on [Discord](https://discord.gg/aby2dDHtgt), in **#bugs**. Send the `debug.log` file too: in **Start here → Something not working** there's a button that opens its folder.
+
+For suggestions, use **#sugestoes**.
+
+---
+
+[← Safety](https://github.com/zahduk/guia-do-exilado/wiki/Safety)

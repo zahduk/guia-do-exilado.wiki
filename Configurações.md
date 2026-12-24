@@ -1,40 +1,24 @@
-# Configurações
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki">Início</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Settings">English</a></sub>
 
-As Configurações ficam no botão de **engrenagem**, no topo do app, ao lado dos botões da janela. O botão **?** ao lado abre a **Central de ajuda** (seus atalhos, suporte pelo Discord e a documentação).
+Ficam na engrenagem, no topo da janela. A pesquisa do menu ajuda a achar cada opção.
 
-![Configurações](images/configuracoes.jpg)
+| Onde | O que tem |
+|---|---|
+| **Geral e interface** | Idiomas, tamanho da janela e cada painel do jogo |
+| **Integrações** | Arquivo do jogo, personagem e Path of Building 2 |
+| **Atalhos** | As teclas |
+| **Campanha** | Guia Completo, Básico ou Rush, e o cronômetro |
+| **Regex e mapas** | Menu do F6 e perfil de mapas |
+| **Preço** | Price check e conta do trade |
+| **Transmissão (OBS)** | Link para a sua live |
+| **Versão** | Atualizações |
 
-No topo do menu há uma busca: digite o que procura ("CapsLock", "HUD", "liga") para achar a opção.
+## As mais procuradas
 
-| Seção | O que tem |
-| --- | --- |
-| **Geral e interface** | Idioma do app, idioma do jogo, escala da interface; abrir o Guia com ESC/Shift+Espaço, iniciar na bandeja e desenhar sem a placa de vídeo; tamanho geral dos overlays e um bloco para cada overlay (ligar, tamanho, posição e visual) |
-| **Integrações** | Arquivo de log do jogo (`Client.txt`), personagem, título da janela do jogo e pasta do Path of Building 2 |
-| **Atalhos** | Todas as teclas, a omnikey e as teclas de dentro dos overlays; avisa quando outro programa usa a mesma tecla |
-| **Campanha** | Guia (opcionais, avançar sozinho) e cronômetro (AFK, esconderijo) |
-| **Regex e mapas** | Menu rápido F6 (só favoritas, fechar depois de escolher, colar no jogo) e perfil de risco ativo |
-| **Preço** | Opções da checagem de preço, liga e o login no site de trade |
-| **Transmissão (OBS)** | [Link para a live](Transmissão-OBS) |
-| **Versão** | Versão instalada e botão de atualizar |
-| **Sobre e créditos** | Sobre o projeto e as licenças |
-| **Apoiar o projeto** | Como dar uma força (o app é e sempre vai ser gratuito) |
+- **Aumentar os painéis:** mude o **Tamanho geral dos overlays**. Cada painel também tem o seu tamanho.
+- **Desligar um painel:** em **Geral e interface**.
+- **Idioma:** o do app e o do jogo são duas opções separadas.
 
-![Atalhos](images/configuracoes-atalhos.jpg)
+---
 
-## Idiomas
-
-São dois ajustes separados:
-
-- **Idioma do aplicativo:** português (Brasil) ou English.
-- **Idioma do jogo:** inglês (padrão) ou português. Vale para tudo que é do jogo: itens, moedas, gemas, modificadores, áreas e chefes, com os nomes oficiais.
-
-Escolha o mesmo idioma do seu cliente do PoE2: as buscas de regex e a leitura dos itens dependem dele.
-
-## Tamanho
-
-- **Escala da interface** aumenta ou diminui a janela principal (não muda os overlays).
-- **Tamanho geral dos overlays** muda todos os overlays de uma vez; cada overlay também tem o próprio tamanho.
-
-## Se o jogo travar com o app aberto
-
-Ligue **Desativar aceleração por hardware** em Geral e interface e reinicie o app.
+[← Live e OBS](https://github.com/zahduk/guia-do-exilado/wiki/Live-e-OBS) &nbsp;·&nbsp; [Segurança →](https://github.com/zahduk/guia-do-exilado/wiki/Seguran%C3%A7a)

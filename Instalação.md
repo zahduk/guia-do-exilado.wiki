@@ -1,33 +1,32 @@
-# Instalação
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki">Início</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Installation">English</a></sub>
 
-## Baixar
+Escolha um dos dois arquivos:
 
-Na página de [Releases](https://github.com/zahduk/guia-do-exilado/releases/latest) há dois arquivos:
+| Arquivo | Para quem |
+|---|---|
+| **Instalador** | Quase todo mundo. Instala e cria o atalho no menu Iniciar. |
+| **Portátil** | Quem não quer instalar nada. |
 
-- **instalador**: instala o app e cria atalho no menu Iniciar;
-- **portátil**: não instala nada, é só abrir.
+**[Baixar a última versão](https://github.com/zahduk/guia-do-exilado/releases/latest)**
 
-> Na primeira vez, o Windows pode avisar "aplicativo não reconhecido" (SmartScreen). Clique em **Mais informações → Executar assim mesmo**. Isso acontece porque o app ainda não tem certificado de assinatura; não quer dizer que o arquivo tem vírus. O código completo está no repositório.
+> [!NOTE]
+> O Windows pode avisar "aplicativo não reconhecido". Clique em **Mais informações** e depois em **Executar assim mesmo**. Isso aparece porque o app ainda não tem certificado de assinatura.
 
-## Primeiro uso
+## Primeira vez
 
-1. Abra o Guia do Exilado. Ele fica num ícone na bandeja (ao lado do relógio).
-2. Ele encontra sozinho o log do PoE2 (Steam, GGG ou Epic). Se não achar, indique o arquivo `Client.txt` em **Configurações → Integrações**.
-3. No rodapé aparece **Acompanhando o jogo**, com o nome e o nível do personagem, quando está tudo certo.
-4. Jogue em **janela** ou **tela cheia sem bordas**, para os overlays aparecerem por cima do jogo.
-5. Escolha o idioma do app e o **idioma do jogo** em **Configurações → Geral e interface** (o idioma do jogo precisa ser o mesmo do seu cliente).
+1. Deixe o jogo em **janela** ou **tela cheia sem bordas**. Em tela cheia normal, nada aparece por cima dele.
+2. Abra o Guia do Exilado e entre no jogo com um personagem.
+3. Olhe o rodapé do app: ele deve mostrar **Acompanhando o jogo**.
+4. Em **Configurações → Geral e interface**, deixe o **idioma do jogo** igual ao do seu Path of Exile 2.
 
-## Abrir o app durante o jogo
+Se **Acompanhando o jogo** não aparecer, escolha o arquivo `Client.txt` do jogo em **Configurações → Integrações**.
 
-Com o PoE2 em primeiro plano, **segure ESC** (ou aperte **Shift+Espaço**): o Guia aparece por cima do jogo, sem pausar a partida. Um toque rápido no ESC continua funcionando normalmente no jogo. Ao clicar de volta no jogo, o Guia some.
+## No dia a dia
 
-O X da janela só esconde o app. Para fechar de vez, use **Sair** no ícone da bandeja.
+- **Segure <kbd>ESC</kbd>** no jogo para abrir o Guia por cima dele. Um toque rápido continua abrindo o menu do jogo.
+- O **X** só esconde a janela. Para fechar de vez, use **Sair** no ícone ao lado do relógio.
+- Quando sai uma versão nova, aparece o botão **Atualizar agora**. Suas configurações são mantidas.
 
-## Atualizações
+---
 
-O app confere sozinho se há versão nova e mostra o botão **Atualizar agora** (também em **Configurações → Versão**):
-
-- versão instalada: baixa o instalador novo, instala e reabre;
-- versão portátil: baixa o EXE novo na mesma pasta e abre (o antigo pode ser apagado).
-
-Suas configurações, buscas salvas, builds e notas continuam depois de atualizar.
+[Atalhos →](https://github.com/zahduk/guia-do-exilado/wiki/Atalhos)

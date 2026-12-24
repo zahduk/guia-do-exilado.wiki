@@ -1,35 +1,37 @@
-# Hotkeys
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki/English">Home</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Atalhos">Português</a></sub>
 
-Hotkeys only work with **PoE2 in front**; outside the game, the keys work as usual. All of them can be changed or turned off in **Settings → Hotkeys**. Each key press does at most one action in the game (see [Security and privacy](Security-and-privacy)).
+They only work with the game in front. You can change any key in **Start here → Hotkeys**.
 
-The **?** button at the top of the app opens the **Help center**, with your actual hotkeys (the ones you set).
+### With the mouse over an item
 
-![Help center](images/en/ajuda.jpg)
+| Key | What it does |
+|---|---|
+| <kbd>Ctrl</kbd>+<kbd>D</kbd> | Shows the [price](https://github.com/zahduk/guia-do-exilado/wiki/Price-checker). Closes when you move the mouse away. |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd> | Shows the price and keeps the window open. |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> | Tells you if the item is [better than yours](https://github.com/zahduk/guia-do-exilado/wiki/PoB2-Upgrader). |
+| <kbd>CapsLock</kbd> | Item details, [waystone](https://github.com/zahduk/guia-do-exilado/wiki/Maps) rating or your build's gems. |
 
-| Key (default) | What it does |
-| --- | --- |
-| **Hold ESC** or **Shift+Space** | Opens the Guide over the game |
-| **CapsLock** (omnikey) | Reads the item under the mouse: item info, waystone, build gems or the Instill emotion count |
-| **Ctrl+D** | Price check (closes when you move the mouse away) |
-| **Ctrl+Alt+D** | Price check (stays until Esc or a click outside) |
-| **Ctrl+Shift+C** | Upgrader card: does the item upgrade your build? |
-| **F6** | Quick menu with your favorite regex searches |
-| **F3** | Chat macro menu |
-| **F5** | Go to hideout (`/hideout`) |
-| **Alt+L** | Current area layouts |
-| **Alt+T** | Your build's passive tree over the game's tree |
-| **Hold F7** | poe.ninja price on each stash slot |
-| **Alt+R** | Rune rewards (Runeshape Combinations) |
+### While you play
 
-No default key (set one if you want): next and previous campaign step, pause the timer and show/hide the HUD.
+| Key | What it does |
+|---|---|
+| <kbd>F3</kbd> | [Ready-made messages](https://github.com/zahduk/guia-do-exilado/wiki/Tools) menu |
+| <kbd>F5</kbd> | Goes to your hideout |
+| <kbd>F6</kbd> | Your [favorite searches](https://github.com/zahduk/guia-do-exilado/wiki/Regex-searches) |
+| Hold <kbd>F7</kbd> | [Prices over your stash](https://github.com/zahduk/guia-do-exilado/wiki/Economy-and-stash) |
+| <kbd>F8</kbd> | [Live search](https://github.com/zahduk/guia-do-exilado/wiki/Buying-and-selling) card |
+| <kbd>F9</kbd> | Rune rewards, with prices |
+| <kbd>Alt</kbd>+<kbd>H</kbd> | Shows or hides the [campaign](https://github.com/zahduk/guia-do-exilado/wiki/Campaign) panel |
+| <kbd>Alt</kbd>+<kbd>L</kbd> | Area layouts |
+| <kbd>Alt</kbd>+<kbd>B</kbd> | [Guide build](https://github.com/zahduk/guia-do-exilado/wiki/Guide-build) |
+| <kbd>Alt</kbd>+<kbd>T</kbd> | Your build's tree over the game's tree |
+| Hold <kbd>ESC</kbd> | Opens the Guide |
 
-## Inside the overlays
+With a panel open, <kbd>Q</kbd> and <kbd>E</kbd> switch stage, gems or tree.
 
-While the overlay is open, without taking the game's focus:
+> [!TIP]
+> If a key doesn't work, another program may be using it. The app tells you on the Hotkeys screen.
 
-- **Build gems:** **Q** and **E** switch the gem set.
-- **Passive tree:** **Q** and **E** switch trees (when the build has more than one), the **arrow keys** move the drawing and **+** / **−** change its size.
+---
 
-These keys are also in **Settings → Hotkeys › Inside the overlays**.
-
-> If a key does nothing, **Settings → Hotkeys** tells you when another program already uses it, or when the game runs as administrator.
+[← Installation](https://github.com/zahduk/guia-do-exilado/wiki/Installation) &nbsp;·&nbsp; [Campaign →](https://github.com/zahduk/guia-do-exilado/wiki/Campaign)

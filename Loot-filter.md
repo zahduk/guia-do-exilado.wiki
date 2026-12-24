@@ -1,26 +1,25 @@
-# Loot filter
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki/English">Home</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Filtro-de-itens">Português</a></sub>
 
-The **Loot filter** tab tweaks the item filter you follow (NeverSink, FilterBlade or your own) without leaving the game or opening the browser. You choose what shows, hide what you don't care about and change how each item is highlighted. When the original filter updates, your changes stay.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/en/filtro.jpg" width="860" alt="Loot Filter tab with currency split by tier"></p>
 
-![Loot filter](images/en/filtro.jpg)
+Change the filter you already use, like NeverSink or one from FilterBlade.
 
-## Getting started
+1. Follow a filter on the site and pick it in the game options.
+2. In the app, untick what you want to hide or drag an item to another tier.
+3. Click **Apply in game**.
+4. In game, pick the filter called **GuiaDoExilado**.
 
-1. Follow an online filter and select it in the game options. As soon as the game downloads it, it shows up here.
-2. Browse the categories in the side menu (Currency and rewards, Endgame, Campaign...). To hide a whole tier, untick the box next to it.
-3. To change an item's highlight, open the tier and drag the item to another tier. Right-click also moves or removes it.
-4. Click **Apply in game**. The filter shows in the game as **GuiaDoExilado**.
+## What you can do
 
-Each tier shows a preview in the game's colors, the minimap icon, the light beam and the sound. **Search item** finds an item by name.
+- Hide or show a whole tier.
+- Move an item to another tier.
+- Change colors and sound.
+- Undo anything in **Your changes**.
 
-## Undo
+When the original filter has a new version, click **Apply in game**. Your changes are kept.
 
-**Your changes** lists everything you changed: undo one change or go back to the original filter.
+If you don't have a filter yet, see the ready ones in **Zahduk's Filters**.
 
-## When the filter updates
+---
 
-- A marker shows on the Loot filter tab. Click **Apply in game** to use the new version with your changes.
-- **Get update** asks the game for the newest version of the filter.
-- If a change no longer fits the new version, it gets flagged in **Your changes** for you to review.
-
-> Your changes live in Guia do Exilado: the original filter on the website doesn't change.
+[← Maps](https://github.com/zahduk/guia-do-exilado/wiki/Maps) &nbsp;·&nbsp; [Craft and Instill →](https://github.com/zahduk/guia-do-exilado/wiki/Craft-and-Instill)

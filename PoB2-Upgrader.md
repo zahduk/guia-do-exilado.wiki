@@ -1,30 +1,32 @@
-# PoB2 Upgrader
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki/English">Home</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Upgrader">Português</a></sub>
 
-Find out whether an item is better for your build before you buy or equip it. The Upgrader uses the **Path of Building 2** installed on your computer to do the math and gives the item a **score from 0 to 100**.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/en/upgrader.jpg" width="860" alt="Upgrader with the character gear"></p>
 
-![Upgrader](images/upgrader.jpg)
+Shows if an item is better than yours. It uses your own character in Path of Building 2.
 
-The top has four parts: **My builds**, **Compare item**, **Find upgrades** and **How to use**. On the right, the Path of Building 2 status (the folder is found by itself; if not, pick it in **Settings → Integrations**).
+## Set it up (just once)
 
-## Getting started
+1. Install **Path of Building 2**. The app finds it by itself.
+2. In it, import your character and pick your main skill.
+3. Copy the code and paste it in the **Upgrader**.
 
-1. Install Path of Building 2.
-2. In **My builds**, import your build: from the PoB2 file, the build code or a pobb.in link. Before that, select your **main damage skill** in PoB2; without it, damage is not calculated right.
-3. In the game, hover an item and press **Ctrl+Shift+C**. A card shows the score and what gets better or worse.
-4. In **Compare item**, see the full comparison, line by line, like in PoB.
-5. In **Find upgrades**, the Guide searches the trade site for items that improve your build and shows each one's score.
+When you level up or change gear, paste it again.
 
-![How to use](images/en/upgrader-como-usar.jpg)
+## Compare an item
 
-## Reading the score
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/en/comparar.jpg" alt="Card comparing the new item with the equipped one"></p>
 
-- **50** means the same as the item you use today. Above 50 is an upgrade; below, a downgrade.
-- If the item makes you lose your resistance cap or miss mana, level or attributes, the card warns you, even with a high score.
+In game, mouse over the item and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.
 
-## Tips
+A **score of 50** is the same as what you're wearing. Above is better, below is worse. If you'd be short on resistance, mana, level or attributes, the card warns you.
 
-- The top bar shows the active build: switch builds there and choose between **Map** and **Boss**.
-- Signing in to the trade site (**Settings → Price check**) makes the upgrade search more accurate.
-- The card can open near the cursor or on the side, like the price check (Settings → General & interface).
+## Find upgrades
 
-> The Guide never changes your build: the Path of Building 2 file is never modified.
+Click an item in your gear, say how much you want to spend and the app tries the trade listings on your character. The best ones go to the top.
+
+> [!TIP]
+> Pick **Map** or **Boss** at the top of the screen. The result changes between them.
+
+---
+
+[← Price checker](https://github.com/zahduk/guia-do-exilado/wiki/Price-checker) &nbsp;·&nbsp; [Regex searches →](https://github.com/zahduk/guia-do-exilado/wiki/Regex-searches)

@@ -1,37 +1,26 @@
-# Regex
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki">Início</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Regex-searches">English</a></sub>
 
-Monta buscas para o campo de pesquisa do jogo (vendedor e baú). Tudo é copiado para a área de transferência; no jogo, **Ctrl+F → Ctrl+V**. O contador mostra o limite do jogo, de **250 caracteres**.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/regex.jpg" width="860" alt="Tela de Regex com botas, vida e resistências marcadas"></p>
 
-O menu da esquerda tem as categorias: **Vendedor**, **Mapas**, **Tablets**, **Relics** e **Bases de itens**. A categoria Mapas tem página própria: [Mapas](Mapas).
+Marque o que você procura, copie e cole na busca do vendedor ou do baú. O jogo destaca os itens que combinam.
 
-## Vendedor
+1. Escolha o tipo de item e os modificadores.
+2. Clique em **Copiar**.
+3. No jogo, <kbd>Ctrl</kbd>+<kbd>F</kbd> e <kbd>Ctrl</kbd>+<kbd>V</kbd>.
 
-### Salvos
+Serve para vendedor, [mapas](https://github.com/zahduk/guia-do-exilado/wiki/Mapas), tablets, relics e bases de itens.
 
-![Salvos](images/regex-salvos.jpg)
+## Menu rápido
 
-As suas buscas. Em cima, o **Acesso rápido · F6** (as favoritas, na ordem do menu rápido); embaixo, as demais. À direita, a busca escolhida com **Copiar**, **Editar string**, **Colocar no F6** e **Excluir**. **Nova string** cria uma busca do zero; **Exportar** e **Importar** levam as buscas para outro computador.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/menus.jpg" alt="Menus rápidos de macros e de regex"></p>
 
-### Criar
+Clique na estrela para favoritar uma busca. Depois, aperte <kbd>F6</kbd> com o vendedor aberto e escolha a busca. O app cola no jogo.
 
-![Criar](images/regex-criar.jpg)
+Suas buscas ficam em **Minhas buscas**. No fim da lista há algumas prontas para a campanha.
 
-Escolha o **equipamento** (armaduras, armas, mão secundária, acessórios) e os **modificadores** (dano, vida, mana, Spirit, resistências, atributos e outros). A barra de baixo mostra o resumo, o tamanho da busca e os botões **Copiar**, **Salvar** e **Salvar e favoritar**. Cada grupo tem "Marcar todas" e "Limpar".
+> [!IMPORTANT]
+> Se a busca não achar nada, confira se o **idioma do jogo** nas Configurações é o mesmo do seu Path of Exile 2.
 
-### Biblioteca
+---
 
-![Biblioteca](images/regex-biblioteca.jpg)
-
-Buscas prontas: essenciais (botas com velocidade de movimento, resistências, vida, +nível de habilidades) e uma para cada tipo de arma. A estrela favorita para o F6.
-
-## Tablets, Relics e Bases de itens
-
-![Tablets](images/regex-tablets.jpg)
-
-Mesma ideia: escolha o tipo, a raridade e os modificadores, e copie ou salve. Cada categoria tem **Salvos** e **Criar**.
-
-## Menu rápido (F6)
-
-Perto de um vendedor (ou com o baú aberto), aperte **F6**: aparece um menu junto ao mouse com as suas favoritas. Escolha com o mouse, as setas + Enter ou os números **1–9**. A busca é colada no campo de pesquisa do jogo (dá para desligar a colagem automática). As opções do menu ficam em **Configurações → Regex e mapas**.
-
-> As buscas dependem do idioma do seu cliente. Confira o **idioma do jogo** em Configurações.
+[← Upgrader](https://github.com/zahduk/guia-do-exilado/wiki/Upgrader) &nbsp;·&nbsp; [Mapas →](https://github.com/zahduk/guia-do-exilado/wiki/Mapas)

@@ -1,37 +1,26 @@
-# Regex searches
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki/English">Home</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Regex">Português</a></sub>
 
-Builds searches for the game's search box (vendor and stash). Everything is copied to the clipboard; in the game, **Ctrl+F → Ctrl+V**. The counter shows the game's limit of **250 characters**.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/en/regex.jpg" width="860" alt="Regex screen with boots, life and resistances ticked"></p>
 
-The left menu has the categories: **Vendor**, **Maps**, **Tablets**, **Relics** and **Item bases**. Maps has its own page: [Maps](Maps).
+Tick what you're after, copy it and paste it in the vendor or stash search. The game highlights the items that match.
 
-## Vendor
+1. Pick the item type and the modifiers.
+2. Click **Copy**.
+3. In game, <kbd>Ctrl</kbd>+<kbd>F</kbd> and <kbd>Ctrl</kbd>+<kbd>V</kbd>.
 
-### Saved
+Works for vendors, [maps](https://github.com/zahduk/guia-do-exilado/wiki/Maps), tablets, relics and item bases.
 
-![Saved](images/en/regex-salvos.jpg)
+## Quick menu
 
-Your searches. At the top, **Quick access · F6** (your favorites, in quick-menu order); below, the rest. On the right, the chosen search with **Copy**, **Edit string**, **Add to F6** and **Delete**. **New string** creates a search from scratch; **Export** and **Import** move your searches to another computer.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/en/menus.jpg" alt="Quick menus for macros and regex"></p>
 
-### Create
+Click the star to favorite a search. Then press <kbd>F6</kbd> with the vendor open and pick one. The app pastes it in the game.
 
-![Create](images/en/regex-criar.jpg)
+Your searches live in **My searches**. At the end of the list there are some ready-made ones for the campaign.
 
-Pick the **equipment** (armour, weapons, off-hand, accessories) and the **modifiers** (damage, life, mana, Spirit, resistances, attributes and more). The bottom bar shows the summary, the search length and the **Copy**, **Save** and **Save and favorite** buttons. Each group has "Select all" and "Clear".
+> [!IMPORTANT]
+> If the search finds nothing, check that the **game language** in Settings is the one your Path of Exile 2 uses.
 
-### Library
+---
 
-![Library](images/en/regex-biblioteca.jpg)
-
-Ready-made searches: essentials (boots with movement speed, resistances, life, +skill levels) and one for each weapon type. The star adds it to F6.
-
-## Tablets, Relics and Item bases
-
-![Tablets](images/en/regex-tablets.jpg)
-
-Same idea: pick the type, rarity and modifiers, then copy or save. Each category has **Saved** and **Create**.
-
-## Quick menu (F6)
-
-Near a vendor (or with the stash open), press **F6**: a menu shows next to the mouse with your favorites. Pick with the mouse, the arrow keys + Enter or the numbers **1–9**. The search is pasted into the game's search box (you can turn off the auto-paste). The menu options are in **Settings → Regex and maps**.
-
-> Searches depend on your game client's language. Check the **game language** in Settings.
+[← PoB2 Upgrader](https://github.com/zahduk/guia-do-exilado/wiki/PoB2-Upgrader) &nbsp;·&nbsp; [Maps →](https://github.com/zahduk/guia-do-exilado/wiki/Maps)

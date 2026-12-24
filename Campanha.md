@@ -1,45 +1,33 @@
-# Campanha
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki">Início</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Campaign">English</a></sub>
 
-A aba **Campanha** acompanha a sua run pelos **Atos 1 a 4**. O guia avança sozinho lendo o log do jogo: você não precisa marcar nada. São três visões: **Progressão**, **Recompensas** e **Desempenho**. O nível do personagem aparece no canto, com a diferença para o nível da área (em vermelho quando você está abaixo).
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/campanha.jpg" width="860" alt="Aba Campanha com a rota do ato e o objetivo atual"></p>
 
-## Progressão
+O que fazer em cada área, do Ato 1 até os mapas. Quando você entra na próxima área, o guia passa para a próxima etapa.
 
-![Progressão](images/campanha-progressao.jpg)
+- Se você pular uma área, o guia vai para a etapa da área em que você está.
+- Cada personagem guarda a sua etapa e o seu tempo.
+- Para um guia mais curto, escolha Básico ou Rush em **Configurações → Campanha**.
 
-- **Esquerda:** a rota do ato, área por área. As setas ao lado do nome trocam de ato; o **i** mostra a legenda dos ícones (chefe, recompensa, cidade, waypoint, NPC).
-- **Direita:** o **objetivo atual**, com a paisagem da área ao fundo, o **bônus permanente** que dá para pegar ali e o **próximo destino**.
-- **Embaixo:** uma faixa de progresso por ato e o cronômetro.
-- **Voltar** e **Próxima etapa** ajustam o guia à mão; os botões do meio reiniciam a run e iniciam ou pausam o cronômetro.
+## No jogo
 
-Como o guia avança:
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/hud.jpg" alt="Painel da campanha por cima do jogo"></p>
 
-- Sozinho, quando você entra na área de destino.
-- Se você pular etapas, ele se acerta ao entrar numa área mais à frente.
-- Morrer ou voltar ao checkpoint não avança a missão.
-- Conteúdo **opcional** (chefes extras, baús) aparece junto do passo, sem desviar a rota.
+A etapa atual fica num painel pequeno na tela. Arraste pela imagem do ato para mudar de lugar. <kbd>Alt</kbd>+<kbd>H</kbd> mostra ou esconde.
 
 ## Layouts da área
 
-![Layouts da área](images/campanha-layouts.jpg)
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/layouts.jpg" alt="Três layouts possíveis da mesma área"></p>
 
-No objetivo atual, **Ver layouts da área** mostra os desenhos possíveis do mapa da área. Clique no desenho igual ao seu minimapa: o Guia lembra a escolha. Dá para girar e espelhar cada desenho. No jogo, a mesma coisa abre por cima da tela com **Alt+L** (veja [Overlays no jogo](Overlays-no-jogo)).
+Aperte <kbd>Alt</kbd>+<kbd>L</kbd> e clique no desenho igual ao seu minimapa. Ele mostra onde ficam a saída e o chefe.
 
 ## Recompensas
 
-![Recompensas](images/campanha-recompensas.jpg)
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/recompensas.jpg" width="860" alt="Lista de recompensas permanentes da campanha"></p>
 
-Todos os bônus permanentes da campanha (pontos passivos, Spirit, resistências, vida e outros), na ordem dos atos, com a imagem do item da missão. No topo, quanto você já pegou. Dá para pesquisar, filtrar por ato e ver só **Deveria ter pego** (ficou para trás) ou **Ainda vou pegar**. Não precisa marcar nada: a lista segue a etapa atual. O alfinete leva direto à etapa do guia.
+Todos os pontos passivos, Spirit, resistências e vida que a campanha dá. O filtro **Deveria ter pego** mostra o que ficou faltando.
 
-## Desempenho
+A aba **Desempenho** guarda o tempo de cada ato e compara com o seu recorde.
 
-![Desempenho](images/campanha-desempenho.jpg)
+---
 
-Tempo total, tempo do ato atual e progresso. A tabela mostra cada ato com o tempo atual, o **recorde** e a diferença. **Exportar CSV** salva os tempos numa planilha.
-
-## Cronômetro
-
-Conta o tempo total e o de cada ato. Pausa sozinho quando o jogo perde o foco, quando você fica parado (AFK) e na tela de login; no esconderijo é opcional. As regras ficam em **Configurações → Campanha**.
-
-## HUD
-
-O passo atual também aparece por cima do jogo, no **HUD**. Veja [Overlays no jogo](Overlays-no-jogo).
+[← Atalhos](https://github.com/zahduk/guia-do-exilado/wiki/Atalhos) &nbsp;·&nbsp; [Build do guia →](https://github.com/zahduk/guia-do-exilado/wiki/Build-do-guia)

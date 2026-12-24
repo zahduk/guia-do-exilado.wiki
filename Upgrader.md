@@ -1,30 +1,32 @@
-# Upgrader
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki">Início</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/PoB2-Upgrader">English</a></sub>
 
-Descubra se um item é melhor para a sua build antes de comprar ou equipar. O Upgrader usa o **Path of Building 2** instalado no seu computador para fazer as contas e dá uma **nota de 0 a 100** para o item.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/upgrader.jpg" width="860" alt="Upgrader com o equipamento do personagem"></p>
 
-![Upgrader](images/upgrader.jpg)
+Mostra se um item é melhor que o seu. A conta é feita com o seu personagem, no Path of Building 2.
 
-O topo tem quatro partes: **Minhas builds**, **Comparar item**, **Buscar upgrades** e **Como usar**. À direita, o estado do Path of Building 2 (a pasta é achada sozinha; se não, escolha em **Configurações → Integrações**).
+## Preparar (só uma vez)
 
-## Primeiros passos
+1. Instale o **Path of Building 2**. O app encontra sozinho.
+2. Nele, importe seu personagem e escolha sua habilidade principal.
+3. Copie o código e cole no **Upgrader**.
 
-1. Instale o Path of Building 2.
-2. Em **Minhas builds**, importe a sua build: pelo arquivo do PoB2, pelo código da build ou por um link do pobb.in. Antes, deixe a **skill principal de dano** selecionada no PoB2; sem isso, o dano não é calculado direito.
-3. No jogo, passe o mouse num item e aperte **Ctrl+Shift+C**. Aparece um card com a nota e o que melhora ou piora.
-4. Em **Comparar item**, veja a comparação completa, linha por linha, como no PoB.
-5. Em **Buscar upgrades**, o Guia procura no trade itens que melhoram a sua build e mostra a nota de cada um.
+Quando subir de nível ou trocar de item, cole de novo.
 
-![Como usar](images/upgrader-como-usar.jpg)
+## Comparar um item
 
-## Como ler a nota
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/zahduk/guia-do-exilado/images/pt/comparar.jpg" alt="Card que compara o item novo com o equipado"></p>
 
-- **50** quer dizer igual ao item que você usa hoje. Acima de 50 é upgrade; abaixo, downgrade.
-- Se o item fizer você perder o teto de resistência ou faltar mana, nível ou atributo, o card avisa, mesmo com nota alta.
+No jogo, mouse em cima do item e <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>.
 
-## Dicas
+A **nota 50** é igual ao que você usa. Acima é melhor, abaixo é pior. Se faltar resistência, mana, nível ou atributo, o card avisa.
 
-- A barra de cima mostra a build ativa: por ela você troca de build e escolhe entre **Mapa** e **Chefe**.
-- Entrar com a sua conta do trade (**Configurações → Preço**) deixa a busca de upgrades mais precisa.
-- O card pode abrir perto do cursor ou na lateral, como o price check (Configurações → Geral e interface).
+## Buscar upgrades
 
-> O Guia não muda a sua build: o arquivo do Path of Building 2 nunca é alterado.
+Clique num item do seu equipamento, diga quanto quer gastar e o app testa os anúncios do trade no seu personagem. Os melhores ficam no topo.
+
+> [!TIP]
+> Escolha **Mapa** ou **Chefe** no topo da tela. O resultado muda de um para o outro.
+
+---
+
+[← Price check](https://github.com/zahduk/guia-do-exilado/wiki/Price-check) &nbsp;·&nbsp; [Regex →](https://github.com/zahduk/guia-do-exilado/wiki/Regex)

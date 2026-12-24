@@ -1,35 +1,37 @@
-# Atalhos
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki">Início</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Hotkeys">English</a></sub>
 
-Os atalhos só funcionam com o **PoE2 em primeiro plano**; fora do jogo, as teclas funcionam normalmente. Todas podem ser trocadas ou desligadas em **Configurações → Atalhos**. Cada tecla sua faz no máximo uma ação no jogo (veja [Segurança e privacidade](Segurança-e-privacidade)).
+Funcionam só com o jogo na frente. Dá para trocar qualquer tecla em **Comece aqui → Atalhos**.
 
-O botão **?** no topo do app abre a **Central de ajuda**, com os seus atalhos de verdade (os que você configurou).
+### Com o mouse em cima de um item
 
-![Central de ajuda](images/ajuda.jpg)
+| Tecla | O que faz |
+|---|---|
+| <kbd>Ctrl</kbd>+<kbd>D</kbd> | Mostra o [preço](https://github.com/zahduk/guia-do-exilado/wiki/Price-check). Fecha quando você tira o mouse. |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd> | Mostra o preço e deixa a janela aberta. |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> | Diz se o item é [melhor que o seu](https://github.com/zahduk/guia-do-exilado/wiki/Upgrader). |
+| <kbd>CapsLock</kbd> | Detalhes do item, avaliação da [waystone](https://github.com/zahduk/guia-do-exilado/wiki/Mapas) ou gemas da sua build. |
 
-| Tecla (padrão) | O que faz |
-| --- | --- |
-| **Segurar ESC** ou **Shift+Espaço** | Abre o Guia por cima do jogo |
-| **CapsLock** (omnikey) | Lê o item sob o mouse: informações do item, waystone, gemas da build ou contagem das emoções do Instill |
-| **Ctrl+D** | Checagem de preço (fecha sozinha ao afastar o mouse) |
-| **Ctrl+Alt+D** | Checagem de preço (fica na tela até Esc ou clique fora) |
-| **Ctrl+Shift+C** | Card do Upgrader: o item melhora a sua build? |
-| **F6** | Menu rápido das suas buscas de regex favoritas |
-| **F3** | Menu de macros de chat |
-| **F5** | Ir para o esconderijo (`/hideout`) |
-| **Alt+L** | Layouts da área atual |
-| **Alt+T** | Árvore de passivas da build por cima da árvore do jogo |
-| **Segurar F7** | Preços do poe.ninja em cada espaço do baú |
-| **Alt+R** | Recompensas das runas (Runeshape Combinations) |
+### Durante o jogo
 
-Sem tecla padrão (configure se quiser): próxima etapa e etapa anterior da campanha, pausar o cronômetro e mostrar/esconder o HUD.
+| Tecla | O que faz |
+|---|---|
+| <kbd>F3</kbd> | Menu de [mensagens prontas](https://github.com/zahduk/guia-do-exilado/wiki/Ferramentas) |
+| <kbd>F5</kbd> | Vai para o hideout |
+| <kbd>F6</kbd> | Suas [buscas favoritas](https://github.com/zahduk/guia-do-exilado/wiki/Regex) |
+| Segurar <kbd>F7</kbd> | [Preços em cima do baú](https://github.com/zahduk/guia-do-exilado/wiki/Economia-e-ba%C3%BA) |
+| <kbd>F8</kbd> | Card da [busca ao vivo](https://github.com/zahduk/guia-do-exilado/wiki/Comprar-e-vender) |
+| <kbd>F9</kbd> | Recompensas das runas, com preço |
+| <kbd>Alt</kbd>+<kbd>H</kbd> | Mostra ou esconde a [campanha](https://github.com/zahduk/guia-do-exilado/wiki/Campanha) |
+| <kbd>Alt</kbd>+<kbd>L</kbd> | Layouts da área |
+| <kbd>Alt</kbd>+<kbd>B</kbd> | [Build do guia](https://github.com/zahduk/guia-do-exilado/wiki/Build-do-guia) |
+| <kbd>Alt</kbd>+<kbd>T</kbd> | Árvore da build por cima da árvore do jogo |
+| Segurar <kbd>ESC</kbd> | Abre o Guia |
 
-## Dentro dos overlays
+Com o painel aberto, <kbd>Q</kbd> e <kbd>E</kbd> trocam de etapa, de gemas ou de árvore.
 
-Com o overlay aberto, sem pegar o foco do jogo:
+> [!TIP]
+> Se uma tecla não funcionar, outro programa pode estar usando a mesma. O app avisa na tela de Atalhos.
 
-- **Gemas da build:** **Q** e **E** trocam o conjunto de gemas.
-- **Árvore:** **Q** e **E** trocam de árvore (quando a build tem mais de uma), as **setas** movem o desenho e **+** / **−** mudam o tamanho.
+---
 
-Essas teclas também ficam em **Configurações → Atalhos › Dentro dos overlays**.
-
-> Se uma tecla não funcionar, o app avisa em **Configurações → Atalhos** quando outro programa já usa a mesma tecla, ou quando o jogo está rodando como administrador.
+[← Instalação](https://github.com/zahduk/guia-do-exilado/wiki/Instala%C3%A7%C3%A3o) &nbsp;·&nbsp; [Campanha →](https://github.com/zahduk/guia-do-exilado/wiki/Campanha)

@@ -1,33 +1,32 @@
-# Installation
+<sub><a href="https://github.com/zahduk/guia-do-exilado/wiki/English">Home</a> · <a href="https://github.com/zahduk/guia-do-exilado/wiki/Instala%C3%A7%C3%A3o">Português</a></sub>
 
-## Download
+Pick one of the two files:
 
-The [Releases](https://github.com/zahduk/guia-do-exilado/releases/latest) page has two files:
+| File | Who it's for |
+|---|---|
+| **Installer** (`instalador`) | Almost everyone. Installs and adds a Start menu shortcut. |
+| **Portable** (`portatil`) | If you'd rather not install anything. |
 
-- **installer**: installs the app and adds a Start menu shortcut;
-- **portable**: installs nothing, just open it.
+**[Download the latest version](https://github.com/zahduk/guia-do-exilado/releases/latest)**
 
-> The first time, Windows may say "Windows protected your PC" (SmartScreen). Click **More info → Run anyway**. This happens because the app does not have a signing certificate yet; it does not mean the file has a virus. The full source code is in the repository.
+> [!NOTE]
+> Windows may say it doesn't recognize the app. Click **More info**, then **Run anyway**. That shows up because the app isn't signed yet.
 
-## First run
+## First time
 
-1. Open Guia do Exilado. It lives in a tray icon (next to the clock).
-2. It finds the PoE2 log by itself (Steam, GGG or Epic). If it can't, pick the `Client.txt` file in **Settings → Integrations**.
-3. The bottom bar shows **Following your game**, with your character's name and level, when everything works.
-4. Play in **windowed** or **borderless fullscreen** so the overlays can show over the game.
-5. Choose the app language and the **game language** in **Settings → General & interface** (the game language must match your game client).
+1. Set the game to **windowed** or **borderless fullscreen**. In regular fullscreen nothing can show on top of it.
+2. Open Guia do Exilado and enter the game with a character.
+3. Look at the bottom of the app: it should say **Following your game**.
+4. In **Settings → General & interface**, set the **game language** to the one your Path of Exile 2 uses.
 
-## Opening the app while playing
+If **Following your game** doesn't show, pick the game's `Client.txt` file in **Settings → Integrations**.
 
-With PoE2 in front, **hold ESC** (or press **Shift+Space**): the Guide shows over the game without pausing it. A quick tap on ESC still works normally in the game. Click back on the game and the Guide hides.
+## Day to day
 
-The window's X only hides the app. To quit for good, use **Quit** on the tray icon.
+- **Hold <kbd>ESC</kbd>** in game to open the Guide on top of it. A quick tap still opens the game menu.
+- The **X** only hides the window. To close it for good, use **Quit** on the icon next to the clock.
+- When a new version is out, you'll see an **Update now** button. Your settings are kept.
 
-## Updates
+---
 
-The app checks for new versions by itself and shows an **Update now** button (also in **Settings → Version**):
-
-- installed version: downloads the new installer, installs and reopens;
-- portable version: downloads the new EXE into the same folder and opens it (you can delete the old one).
-
-Your settings, saved searches, builds and notes stay after updating.
+[Hotkeys →](https://github.com/zahduk/guia-do-exilado/wiki/Hotkeys)
